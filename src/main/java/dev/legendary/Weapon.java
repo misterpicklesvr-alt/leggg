@@ -24,35 +24,11 @@ public enum Weapon {
             Map.of('N', Material.NETHER_STAR, 'G', Material.GOLD_BLOCK,
                     'S', Material.NETHERITE_SWORD, 'B', Material.BLAZE_ROD),
             List.of("Forged from the first sunrise.",
+                    "Combo: each consecutive hit deals +1 damage (max +10).",
+                    "Combo resets after 3 seconds without hitting.",
                     "Passive: +6 damage and fire against the undead.",
                     "Right-click: Holy Burst (heal + burn nearby undead), 20s cooldown."),
-            new Object[]{Enchantment.SHARPNESS, 7, Enchantment.LOOTING, 4, Enchantment.SWEEPING_EDGE, 3}),
-
-    STORMBRINGER("stormbringer", Material.NETHERITE_AXE, "Stormbringer", NamedTextColor.AQUA,
-            new String[]{" N ", "LAL", " B "},
-            Map.of('N', Material.NETHER_STAR, 'L', Material.LIGHTNING_ROD,
-                    'A', Material.NETHERITE_AXE, 'B', Material.BREEZE_ROD),
-            List.of("The sky answers to its wielder.",
-                    "Passive: 25% chance to call lightning on hit.",
-                    "Right-click: Smite the block you are looking at, 15s cooldown."),
-            new Object[]{Enchantment.SHARPNESS, 7, Enchantment.EFFICIENCY, 6}),
-
-    SOULREAPER("soulreaper", Material.NETHERITE_HOE, "Soulreaper", NamedTextColor.DARK_PURPLE,
-            new String[]{" W ", "EHE", " B "},
-            Map.of('W', Material.WITHER_SKELETON_SKULL, 'E', Material.ECHO_SHARD,
-                    'H', Material.NETHERITE_HOE, 'B', Material.BLAZE_ROD),
-            List.of("It hungers.",
-                    "Passive: heals you for 25% of the damage you deal.",
-                    "Passive: inflicts Wither on hit."),
-            new Object[]{Enchantment.SHARPNESS, 6, Enchantment.LOOTING, 3}),
-
-    EARTHSHATTER("earthshatter", Material.MACE, "Earthshatter", NamedTextColor.RED,
-            new String[]{" N ", "OMO", " B "},
-            Map.of('N', Material.NETHER_STAR, 'O', Material.CRYING_OBSIDIAN,
-                    'M', Material.MACE, 'B', Material.BREEZE_ROD),
-            List.of("The ground remembers every blow.",
-                    "Passive: hits send a shockwave that damages and launches nearby enemies."),
-            new Object[]{Enchantment.DENSITY, 5, Enchantment.WIND_BURST, 3});
+            new Object[]{Enchantment.SHARPNESS, 5, Enchantment.LOOTING, 4, Enchantment.SWEEPING_EDGE, 3});
 
     private final String id;
     private final Material material;
