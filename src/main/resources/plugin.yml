@@ -1,0 +1,14 @@
+name: LegendaryWeapons
+version: '${project.version}'
+main: dev.legendary.LegendaryPlugin
+api-version: '1.21'
+description: Four legendary weapons with custom textures and recipes.
+commands:
+  legendary:
+    description: Give or list legendary weapons.
+    usage: /legendary <give|list> [weapon] [player]
+    aliases: [lw]
+permissions:
+  legendary.give:
+    description: Allows /legendary give
+    default: op
